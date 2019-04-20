@@ -24,5 +24,4 @@ this course.
 
 ---
 
-[Return to repository index](https://github.com/RHieger/just-express)
-
+[Return to Repository Index](https://github.com/RHieger/just-express)
