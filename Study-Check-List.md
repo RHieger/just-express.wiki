@@ -35,7 +35,10 @@
   * app.path()
   * app.post()
   * app.put()
-  
+  * app.render()
+  * app.route()
+  * app.set()
+  * app.use()
 
 ---
 
