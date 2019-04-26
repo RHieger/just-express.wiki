@@ -18,6 +18,9 @@ This page contains links to ancillary study resources in the following categorie
 
 ### [Study Check List](https://github.com/RHieger/just-express/Study-Check-List)
 
+This page extrapolates features described in the official documentation for Express, and uses
+this list as a checklist of items to be studied throughout the course.
+
 ---
 
 [Return to Wiki Home](https://github.com/RHieger/just-express/wiki)
