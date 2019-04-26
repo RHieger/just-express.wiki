@@ -27,8 +27,11 @@
   * app.enable()
   * app.enabled()
   * app.engine()
+  * app.get(name)
   * app.get()
-
+  * app.listen()
+  * app.METHOD()
+  
 
 ---
 
