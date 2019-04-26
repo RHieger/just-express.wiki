@@ -16,4 +16,8 @@ This page contains links to ancillary study resources in the following categorie
 
 ---
 
+### [Study Check List](https://github.com/RHieger/just-express/Study-Check-List)
+
+---
+
 [Return to Wiki Home](https://github.com/RHieger/just-express/wiki)
