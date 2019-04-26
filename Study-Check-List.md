@@ -31,6 +31,10 @@
   * app.get()
   * app.listen()
   * app.METHOD()
+  * app.param()
+  * app.path()
+  * app.post()
+  * app.put()
   
 
 ---
