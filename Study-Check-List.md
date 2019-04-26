@@ -14,9 +14,21 @@
   * app.locals
   * app.mountpath
   
-  ### Events
+  #### Events
 
   * mount
+
+  #### Methods
+
+  * app.all()
+  * app.delete()
+  * app.disable()
+  * app.disabled()
+  * app.enable()
+  * app.enabled()
+  * app.engine()
+  * app.get()
+
 
 ---
 
