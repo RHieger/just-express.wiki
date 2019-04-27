@@ -40,6 +40,16 @@
   * app.set()
   * app.use()
 
+### Request
+
+  #### Properties
+
+  * req.app
+  * req.baseUrl
+  * req.body
+  *req.cookies
+
+
 ---
 
 [Return to Resources Page](https://github.com/RHieger/just-express/wiki/Resources#Study-Check-List)  
