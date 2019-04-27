@@ -46,8 +46,12 @@
 
   * req.app
   * req.baseUrl
-  * req.body . 
+  * req.body  
   * req.cookies
+  * req.fresh
+  * req.hostname
+  * req.ip
+  * req.jps
 
 
 ---
