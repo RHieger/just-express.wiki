@@ -8,6 +8,10 @@ This page contains links to ancillary study resources in the following categorie
 
 #### [Express - Node.js web application framework](https://expressjs.com/)  
 
+---
+
+### Templating Engines
+
 #### [EJS -- Embedded JavaScript templates](https://ejs.co/)
 
 #### [{{ mustache }}](http://mustache.github.io/) 
