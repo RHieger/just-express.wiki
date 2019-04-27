@@ -8,6 +8,16 @@ This page contains links to ancillary study resources in the following categorie
 
 #### [Express - Node.js web application framework](https://expressjs.com/)  
 
+#### [EJS -- Embedded JavaScript templates](https://ejs.co/)
+
+#### [{{ mustache }}](http://mustache.github.io/) 
+
+#### [Handlebars.js: Minimal Templating on Steroids](https://handlebarsjs.com/) 
+
+#### [Jade - Template Engine](http://jade-lang.com/)
+
+#### [Getting Started - Pug](https://pugjs.org/api/getting-started.html) 
+
 ---
 
 ### Important Middleware Documentation
