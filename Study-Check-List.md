@@ -54,6 +54,8 @@
   * req.ips
   * req.method
   * req.originalUrl
+  * req.params
+  * req.path
 
 
 ---
