@@ -51,7 +51,9 @@
   * req.fresh
   * req.hostname
   * req.ip
-  * req.jps
+  * req.ips
+  * req.method
+  * req.originalUrl
 
 
 ---
