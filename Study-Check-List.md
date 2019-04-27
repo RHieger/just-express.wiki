@@ -56,6 +56,10 @@
   * req.originalUrl
   * req.params
   * req.path
+  * req.protocol
+  * req.query
+  * req.route
+  * req.secure
 
 
 ---
