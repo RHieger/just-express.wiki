@@ -67,7 +67,14 @@
 
   #### Methods
 
-  
+  * req.accepts() 
+  * req.acceptsCharsets()
+  * req.acceptsEncodings()
+  * req.acceptsLanguages()
+  * req.get()
+  * req.is()
+  * req.param()
+  * req.range()
 
 ---
 
