@@ -60,7 +60,14 @@
   * req.query
   * req.route
   * req.secure
+  * req.signedCookies
+  * req.stale
+  * req.subdomains
+  * req.xhr
 
+  #### Methods
+
+  
 
 ---
 
