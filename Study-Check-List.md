@@ -94,6 +94,10 @@
   * res.end()
   * res.format()
   * res.get()
+  * res.json()
+  * res.jsonp()
+  * res.links()
+  * res.location()
 
 ---
 
