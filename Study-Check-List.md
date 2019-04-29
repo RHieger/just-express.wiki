@@ -90,6 +90,10 @@
   * res.attachment()
   * res.cookie()
   * res.clearCookie()
+  * res.download()
+  * res.end()
+  * res.format()
+  * res.get()
 
 ---
 
