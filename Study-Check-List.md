@@ -76,6 +76,21 @@
   * req.param()
   * req.range()
 
+  ### Response
+
+  #### Properties
+
+  * res.app
+  * res.headersSent
+  * res.locals
+
+  #### Methods
+
+  * res.append()
+  * res.attachment()
+  * res.cookie()
+  * res.clearCookie()
+
 ---
 
 [Return to Resources Page](https://github.com/RHieger/just-express/wiki/Resources#Study-Check-List)  
