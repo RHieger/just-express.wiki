@@ -98,6 +98,10 @@
   * res.jsonp()
   * res.links()
   * res.location()
+  * res.redirect()
+  * res.render()
+  * res.send()
+  * res.sendFile()
 
 ---
 
