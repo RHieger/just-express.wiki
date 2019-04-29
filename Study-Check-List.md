@@ -102,6 +102,11 @@
   * res.render()
   * res.send()
   * res.sendFile()
+  * res.sendStatus()
+  * res.set()
+  * res.status()
+  * res.type()
+  * res.vary()
 
 ---
 
