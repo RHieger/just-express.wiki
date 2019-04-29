@@ -108,6 +108,15 @@
   * res.type()
   * res.vary()
 
+  ### Router
+
+  #### Methods
+
+  * router.all()
+  * router.METHOD()
+  * router.param()
+  * router.route()
+
 ---
 
 [Return to Resources Page](https://github.com/RHieger/just-express/wiki/Resources#Study-Check-List)  
