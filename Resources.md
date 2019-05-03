@@ -26,7 +26,9 @@ This page contains links to ancillary study resources in the following categorie
 
 ### Important Middleware Documentation
 
-#### [helmet | npm](https://www.npmjs.com/package/helmet)  
+#### [helmet - npm](https://www.npmjs.com/package/helmet)  
+
+#### [cookie-parser - npm](https://www.npmjs.com/package/cookie-parser)   
 
 ---
 
