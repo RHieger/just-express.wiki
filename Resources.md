@@ -34,7 +34,7 @@ This page contains links to ancillary study resources in the following categorie
 
 ### Important API Documentation
 
-[req.params | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.params) 
+[app.params | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.params) 
 
 [req.param | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.param)
 
