@@ -36,7 +36,7 @@ This page contains links to ancillary study resources in the following categorie
 
 [req.params | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.params) 
 
-[req.param | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.param)
+[app.param | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#app.param)
 
 ### [Study Check List](https://github.com/RHieger/just-express/wiki/Study-Check-List)
 
