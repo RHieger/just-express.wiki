@@ -32,6 +32,12 @@ This page contains links to ancillary study resources in the following categorie
 
 ---
 
+### Important API Documentation
+
+[req.params | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.params) 
+
+[req.param | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.param)
+
 ### [Study Check List](https://github.com/RHieger/just-express/wiki/Study-Check-List)
 
 This page extrapolates features described in the official documentation for Express, and uses
