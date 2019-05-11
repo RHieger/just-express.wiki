@@ -120,7 +120,6 @@
 
 ---
 
-[Return to Resources Page](https://github.com/RHieger/just-express/wiki/Resources#Study-Check-List)  
+[Return to Resources Page](https://github.com/RHieger/just-express/wiki/Resources#Study-Check-List) [View Check List Progress](https://github.com/RHieger/just-express/wiki/Check-List-Progress)
 
-[View Study List Progress]()
 
