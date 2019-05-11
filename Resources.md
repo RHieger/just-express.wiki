@@ -40,6 +40,13 @@ This page contains links to ancillary study resources in the following categorie
 
 [express.router | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#express.router)  
 
+---
+
+### Important Fundamental Concepts
+
+[HTTP headers - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) 
+
+---
 
 ### [Study Check List](https://github.com/RHieger/just-express/wiki/Study-Check-List)
 
