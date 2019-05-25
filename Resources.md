@@ -34,11 +34,17 @@ This page contains links to ancillary study resources in the following categorie
 
 ### Important API Documentation
 
+#### Express.js
+
 [req.params | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#req.params) 
 
 [app.param | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#app.param)
 
 [express.router | Express 4.x - API Reference](http://expressjs.com/en/4x/api.html#express.router)  
+
+#### The Movie Database
+
+[API Overview&mdash;The Movie Database (TMDb)](https://developers.themoviedb.org/3/getting-started/introduction) . 
 
 ---
 
