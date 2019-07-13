@@ -18,9 +18,7 @@ This page contains links to ancillary study resources in the following categorie
 
 #### [Handlebars.js: Minimal Templating on Steroids](https://handlebarsjs.com/) 
 
-#### [Jade - Template Engine](http://jade-lang.com/)
-
-#### [Getting Started - Pug](https://pugjs.org/api/getting-started.html) 
+#### [Getting Started - Pug (formerly Jade)](https://pugjs.org/api/getting-started.html) 
 
 ---
 
